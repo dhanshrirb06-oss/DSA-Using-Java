@@ -1,3 +1,5 @@
+// This example checks whether a number is even or odd using the modulus (%) operator
+
 import java.util.Scanner;
 public class EvenorOdd{
   public static void main(String []args){
