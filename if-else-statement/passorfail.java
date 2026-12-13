@@ -1,3 +1,5 @@
+//Pass or Fail
+
 public class{
   public static void main(String []args){
     int marks = 54;
