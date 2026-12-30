@@ -1,3 +1,20 @@
+/* 
+ * Hollow Rectangle
+ * This program prints a hollow rectangle of stars based on user input for rows and columns.
+ Example:
+
+Enter the number of rows:
+4
+Enter the number of columns:
+5
+*****
+*   *
+*   *
+*****
+
+ */
+
+
 import java.util.Scanner; // importing scanner class
 public class HollowRectangle {
    public static void main(String[] args){
